@@ -16,7 +16,7 @@
 
 ### ✦ Building systems from the ground up ✦
 
-*Python · C · JavaScript · Linux · Open Source*
+
 
 <br/>
 
@@ -31,8 +31,7 @@
 ```python
 nassima = {
     "role"     : ["Full Stack Developer", "Designer"],
-    "stack"    : ["Python", "C", "JavaScript", "HTML5", "CSS3"],
-    "tools"    : ["Flex", "Bison", "Git", "Linux"],
+    "stack"    : ["Python", "C", "JavaScript", "HTML5", "CSS3", "PHP", "MySQL", "Java"],
     "vibe"     : "coding with style ✨",
     "motto"    : "clean code, beautiful interfaces"
 }
@@ -52,7 +51,7 @@ nassima = {
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-username)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/belarbi-nassima-31b685376/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-ec4899?style=for-the-badge&logo=firefox&logoColor=white)](https://your-portfolio.com)
 [![Gmail](https://img.shields.io/badge/Gmail-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nassimangell@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-c084fc?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/be._nassima?igsh=MXdxM3ppcjZkZmxzNw==)
@@ -72,8 +71,8 @@ nassima = {
 ![CSS3](https://img.shields.io/badge/CSS3-3b82f6?style=for-the-badge&logo=css3&logoColor=white)
 ![Flex](https://img.shields.io/badge/Flex-c084fc?style=for-the-badge&logo=gnu&logoColor=white)
 ![Bison](https://img.shields.io/badge/Bison-7c3aed?style=for-the-badge&logo=gnu&logoColor=white)
-![Git](https://img.shields.io/badge/Git-ec4899?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-8b5cf6?style=for-the-badge&logo=linux&logoColor=white)
+
+
 
 </div>
 
